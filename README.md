@@ -1,4 +1,4 @@
-# Dorcas Saray Caicedo Mosquera
+<img src="assets/encabezado.svg" alt="Dorcas Saray Caicedo Mosquera, economista de la Universidad de los Llanos" width="100%">
 
 Economista de la Universidad de los Llanos. Investigo cómo se configuran las desigualdades territoriales en Colombia y de qué manera la presencia del Estado, las finanzas públicas y las políticas públicas inciden en la actividad económica local, para lo cual combino datos municipales, econometría espacial y evaluación de impacto, desde la construcción de las bases de datos hasta la interpretación de los resultados.
 
