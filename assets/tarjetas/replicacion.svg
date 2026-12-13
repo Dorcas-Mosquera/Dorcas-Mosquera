@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190" role="img" aria-labelledby="t d">
+<title id="t">informes-coyuntura-replicacion</title>
+<desc id="d">Código que reproduce los informes de coyuntura de Meta, Casanare y Arauca, desde las bases oficiales hasta el PDF.</desc>
+<style>
+.f{fill:#00304a}
+.b{fill:none;stroke:#0086ad;stroke-opacity:.45}
+.c{font:400 11px "Helvetica Neue",Arial,sans-serif;fill:#97ebdb;letter-spacing:.14em}
+.n{font:600 19px Georgia,"Times New Roman",serif;fill:#ffffff}
+.d{font:400 14px "Helvetica Neue",Arial,sans-serif;fill:#daf8e3}
+.g{font:400 12px "Helvetica Neue",Arial,sans-serif;fill:#00c2c7;letter-spacing:.04em}
+.v{font:600 12px "Helvetica Neue",Arial,sans-serif;fill:#ff8a7a;letter-spacing:.06em}
+.a{fill:#ff8a7a;transform-origin:24px 0;animation:crece 1.2s ease-out both}
+@keyframes crece{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.a{animation:none}}
+</style>
+<rect class="f" width="440" height="190" rx="8"/>
+<rect class="b" x=".5" y=".5" width="439" height="189" rx="7.5"/>
+<rect class="a" x="24" y="22" width="32" height="2"/>
+<text x="24" y="46" class="c">INVESTIGACIÓN REPRODUCIBLE</text>
+<text x="24" y="76" class="n">informes-coyuntura-replicacion</text>
+<text x="24" y="104" class="d">Código que reproduce los informes de coyuntura de</text>
+<text x="24" y="124" class="d">Meta, Casanare y Arauca, desde las bases oficiales</text>
+<text x="24" y="144" class="d">hasta el PDF.</text>
+<text x="24" y="170" class="g">Python | Node.js | 3 DOI</text>
+<text x="416" y="170" class="v" text-anchor="end">VER REPOSITORIO</text>
+</svg>
