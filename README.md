@@ -36,6 +36,8 @@ R, Python y Stata para el análisis estadístico y econométrico; SQL para la ge
 
 En [Dorcas-Mosquera.github.io](https://github.com/Dorcas-Mosquera/Dorcas-Mosquera.github.io) está el código fuente de mi sitio académico, construido con Quarto y publicado con GitHub Pages, mientras que [organizador-semillero-académico](https://github.com/Dorcas-Mosquera/organizador-semillero-acad%C3%A9mico) es una aplicación de escritorio en Electron que desarrollé para gestionar proyectos, tareas, eventos y calendario de un grupo de investigación.
 
+Además, en [coyuntura-meta-2023-2026](https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026) publiqué las tablas y figuras del informe de coyuntura económica del Meta, con sus fuentes, para que las cifras puedan consultarse y reutilizarse citando el informe.
+
 ## Contacto
 
 Para colaboraciones en investigación, análisis de datos territoriales o informes económicos: caicedodorcas1209@gmail.com
