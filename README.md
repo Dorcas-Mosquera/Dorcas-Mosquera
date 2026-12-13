@@ -5,6 +5,7 @@ Economista de la Universidad de los Llanos. Investigo cómo se configuran las de
 - Sitio académico: [dorcas-mosquera.github.io](https://dorcas-mosquera.github.io)
 - ORCID: [0000-0001-7061-5973](https://orcid.org/0000-0001-7061-5973)
 - LinkedIn: [dorcas-caicedo](https://www.linkedin.com/in/dorcas-caicedo)
+- CV: [dorcas-mosquera.github.io/cv.html](https://dorcas-mosquera.github.io/cv.html)
 
 ## Líneas de investigación
 
