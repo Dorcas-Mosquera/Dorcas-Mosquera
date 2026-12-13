@@ -34,13 +34,19 @@ R, Python y Stata para el análisis estadístico y econométrico; SQL para la ge
 
 ## Software y repositorios
 
-En [Dorcas-Mosquera.github.io](https://github.com/Dorcas-Mosquera/Dorcas-Mosquera.github.io) está el código fuente de mi sitio académico, construido con Quarto y publicado con GitHub Pages, mientras que [organizador-semillero-académico](https://github.com/Dorcas-Mosquera/organizador-semillero-acad%C3%A9mico) es una aplicación de escritorio en Electron que desarrollé para gestionar proyectos, tareas, eventos y calendario de un grupo de investigación.
+Cada tarjeta abre el repositorio correspondiente.
 
-Además, en [coyuntura-meta-2023-2026](https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026) publiqué las tablas y figuras del informe de coyuntura económica del Meta, con sus fuentes, para que las cifras puedan consultarse y reutilizarse citando el informe.
-
-El código que reproduce de principio a fin los tres informes de coyuntura (Meta, Casanare y Arauca), desde las bases oficiales hasta el documento en Word y PDF, está en [informes-coyuntura-replicacion](https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion).
-
-También desarrollé [panel-builder-cede](https://github.com/Dorcas-Mosquera/panel-builder-cede), una aplicación en R y Shiny que permite construir, sin escribir código, paneles de datos municipales a partir del Panel Municipal del CEDE, con selección de variables y territorios sobre un mapa y exportación a Excel o CSV.
+<p>
+<a href="https://github.com/Dorcas-Mosquera/Dorcas-Mosquera.github.io"><img src="assets/tarjetas/sitio.svg" width="49%" alt="Dorcas-Mosquera.github.io: código fuente de mi sitio académico, construido con Quarto y GitHub Pages"></a>
+<a href="https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion"><img src="assets/tarjetas/replicacion.svg" width="49%" alt="informes-coyuntura-replicacion: código que reproduce los informes de coyuntura de Meta, Casanare y Arauca"></a>
+</p>
+<p>
+<a href="https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026"><img src="assets/tarjetas/meta.svg" width="49%" alt="coyuntura-meta-2023-2026: tablas y figuras del informe de coyuntura económica del Meta"></a>
+<a href="https://github.com/Dorcas-Mosquera/panel-builder-cede"><img src="assets/tarjetas/panel.svg" width="49%" alt="panel-builder-cede: aplicación para construir paneles municipales desde el Panel Municipal del CEDE"></a>
+</p>
+<p>
+<a href="https://github.com/Dorcas-Mosquera/organizador-semillero-acad%C3%A9mico"><img src="assets/tarjetas/organizador.svg" width="49%" alt="organizador-semillero-académico: aplicación de escritorio para gestionar un grupo de investigación"></a>
+</p>
 
 ## Contacto
 
