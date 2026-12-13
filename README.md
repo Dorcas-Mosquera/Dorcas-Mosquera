@@ -25,6 +25,14 @@ Además de la investigación académica, elaboro informes de coyuntura económic
 - Caicedo Mosquera, D. S. (2026). *Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25137478](https://doi.org/10.5281/zenodo.25137478)
 - Caicedo Mosquera, D. S. (2026). *Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25139076](https://doi.org/10.5281/zenodo.25139076)
 - Caicedo Mosquera, D. S. (2026). *Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25139555](https://doi.org/10.5281/zenodo.25139555)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de Vichada 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25140954](https://doi.org/10.5281/zenodo.25140954)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de las regiones de Colombia 2023-2026: análisis comparativo de las seis regiones naturales*. [doi:10.5281/zenodo.25141270](https://doi.org/10.5281/zenodo.25141270)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de la región Andina 2023-2026: diagnóstico regional con enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25141258](https://doi.org/10.5281/zenodo.25141258)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25141256](https://doi.org/10.5281/zenodo.25141256)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de la región Pacífica 2023-2026: diagnóstico regional con enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25141260](https://doi.org/10.5281/zenodo.25141260)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de la Orinoquía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25141262](https://doi.org/10.5281/zenodo.25141262)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de la Amazonía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25141264](https://doi.org/10.5281/zenodo.25141264)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de la región Insular 2023-2026: diagnóstico regional con enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25141266](https://doi.org/10.5281/zenodo.25141266)
 
 La lista completa, con el estado de cada trabajo, está en la sección de [publicaciones](https://dorcas-mosquera.github.io/publicaciones.html) del sitio.
 
@@ -38,7 +46,7 @@ Cada tarjeta abre el repositorio correspondiente.
 
 <p>
 <a href="https://github.com/Dorcas-Mosquera/Dorcas-Mosquera.github.io"><img src="assets/tarjetas/sitio.svg" width="49%" alt="Dorcas-Mosquera.github.io: código fuente de mi sitio académico, construido con Quarto y GitHub Pages"></a>
-<a href="https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion"><img src="assets/tarjetas/replicacion.svg" width="49%" alt="informes-coyuntura-replicacion: código que reproduce los informes de coyuntura de Meta, Casanare y Arauca"></a>
+<a href="https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion"><img src="assets/tarjetas/replicacion.svg" width="49%" alt="informes-coyuntura-replicacion: código que reproduce los informes de coyuntura departamentales y regionales"></a>
 </p>
 <p>
 <a href="https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026"><img src="assets/tarjetas/meta.svg" width="49%" alt="coyuntura-meta-2023-2026: tablas y figuras del informe de coyuntura económica del Meta"></a>
