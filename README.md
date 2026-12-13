@@ -38,6 +38,8 @@ En [Dorcas-Mosquera.github.io](https://github.com/Dorcas-Mosquera/Dorcas-Mosquer
 
 Además, en [coyuntura-meta-2023-2026](https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026) publiqué las tablas y figuras del informe de coyuntura económica del Meta, con sus fuentes, para que las cifras puedan consultarse y reutilizarse citando el informe.
 
+El código que reproduce de principio a fin los tres informes de coyuntura (Meta, Casanare y Arauca), desde las bases oficiales hasta el documento en Word y PDF, está en [informes-coyuntura-replicacion](https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion).
+
 También desarrollé [panel-builder-cede](https://github.com/Dorcas-Mosquera/panel-builder-cede), una aplicación en R y Shiny que permite construir, sin escribir código, paneles de datos municipales a partir del Panel Municipal del CEDE, con selección de variables y territorios sobre un mapa y exportación a Excel o CSV.
 
 ## Contacto
