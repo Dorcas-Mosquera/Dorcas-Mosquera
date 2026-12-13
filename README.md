@@ -31,6 +31,10 @@ La lista completa, con el estado de cada trabajo, está en la sección de [publi
 
 R, Python y Stata para el análisis estadístico y econométrico; SQL para la gestión de bases de datos; Quarto para documentos reproducibles; Power BI, Tableau y Excel avanzado para indicadores y visualización.
 
+## Software y repositorios
+
+En [Dorcas-Mosquera.github.io](https://github.com/Dorcas-Mosquera/Dorcas-Mosquera.github.io) está el código fuente de mi sitio académico, construido con Quarto y publicado con GitHub Pages, mientras que [organizador-semillero-académico](https://github.com/Dorcas-Mosquera/organizador-semillero-acad%C3%A9mico) es una aplicación de escritorio en Electron que desarrollé para gestionar proyectos, tareas, eventos y calendario de un grupo de investigación.
+
 ## Contacto
 
 Para colaboraciones en investigación, análisis de datos territoriales o informes económicos: caicedodorcas1209@gmail.com
