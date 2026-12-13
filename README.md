@@ -1,72 +1,36 @@
-<h1 align="center">Hola, soy Dorcas Saray</h1>
+# Dorcas Saray Caicedo Mosquera
 
-<p align="center">
-  <a href="mailto:dorcascaicedomosquera@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/dorcas-caicedo" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+Economista de la Universidad de los Llanos. Investigo cómo se configuran las desigualdades territoriales en Colombia y de qué manera la presencia del Estado, las finanzas públicas y las políticas públicas inciden en la actividad económica local, para lo cual combino datos municipales, econometría espacial y evaluación de impacto, desde la construcción de las bases de datos hasta la interpretación de los resultados.
 
-<br>
+- Sitio académico: [dorcas-mosquera.github.io](https://dorcas-mosquera.github.io)
+- ORCID: [0000-0001-7061-5973](https://orcid.org/0000-0001-7061-5973)
+- LinkedIn: [dorcas-caicedo](https://www.linkedin.com/in/dorcas-caicedo)
 
-<h2>Sobre mí</h2>
+## Líneas de investigación
 
-<p align="left">
-Soy estudiante de <strong>Economía</strong> con enfoque en <strong>análisis de datos</strong> y proyectos sociales.<br><br>
-Trabajo con <strong>Python, R, Stata, Tableau y Power BI</strong> para crear dashboards, proyecciones y modelos econométricos que permitan tomar decisiones basadas en datos.<br><br>
-Disfruto transformar información compleja en visualizaciones claras y reportes comprensibles.<br><br>
-Actualmente soy <strong>monitora del semillero de Economía Regional</strong> en la Universidad de los Llanos, participando en investigaciones sobre desarrollo económico regional.<br><br>
-Nivel de inglés intermedio.
-</p>
+Economía regional, economía pública, econometría espacial, desarrollo territorial, evaluación de políticas públicas, economía ambiental, economía del turismo y métodos cuantitativos.
 
-<br>
+## Trabajo reciente
 
-<h2>Tecnologías y herramientas que uso</h2>
+Además de la investigación académica, elaboro informes de coyuntura económica y análisis de datos territoriales, y produzco contenido digital de análisis económico, de modo que los resultados lleguen también a públicos no especializados.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stata-005CAD?style=for-the-badge&logo=stata&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+**Capítulo de libro**
 
-<br>
+- Caicedo Mosquera, D. S., Zambrano Hernández, L. M. y Garay Rodríguez, S. (2026). *Evolución de la actividad económica de explotación de hidrocarburos en el Meta. Un enfoque en política de regalías (2005-2024)*. Universu Editores. ISBN 978-628-96745-3-8.
 
-<h2>Algunos proyectos que me interesan</h2>
+**Documentos de trabajo e informes en Zenodo** (versión 1.0, sin revisión por pares)
 
-<ul>
-  <li>Dashboards para indicadores sociales y económicos a nivel regional y nacional</li>
-  <li>Modelos econométricos para predicción de variables sociales</li>
-  <li>Seguimiento a actividades económicas con reportes técnicos y visualizaciones</li>
-</ul>
+- Caicedo Mosquera, D. S. y Gaitán Mosquera, A. P. (2026). *Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz*. [doi:10.5281/zenodo.25137853](https://doi.org/10.5281/zenodo.25137853)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25137478](https://doi.org/10.5281/zenodo.25137478)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25139076](https://doi.org/10.5281/zenodo.25139076)
+- Caicedo Mosquera, D. S. (2026). *Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado*. [doi:10.5281/zenodo.25139555](https://doi.org/10.5281/zenodo.25139555)
 
-<p>
-(Próximamente compartiré notebooks y dashboards en mis repositorios)
-</p>
+La lista completa, con el estado de cada trabajo, está en la sección de [publicaciones](https://dorcas-mosquera.github.io/publicaciones.html) del sitio.
 
-<br>
+## Herramientas
 
-<h2>GitHub Stats</h2>
+R, Python y Stata para el análisis estadístico y econométrico; SQL para la gestión de bases de datos; Quarto para documentos reproducibles; Power BI, Tableau y Excel avanzado para indicadores y visualización.
 
-<table>
-<tr>
-<td width="60%" align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dorcas-Mosquera&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
-</td>
-<td width="40%" align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Dorcas-Mosquera&theme=tokyonight&hide_border=false&langs_count=6"/>
-</td>
-</tr>
-</table>
+## Contacto
 
-<br>
-
-<h2>Trofeos</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dorcas-Mosquera&theme=tokyonight&margin-w=5&margin-h=5&no-bg=true" alt="Trophies"/>
-</p>
-
+Para colaboraciones en investigación, análisis de datos territoriales o informes económicos: caicedodorcas1209@gmail.com
