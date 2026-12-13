@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190" role="img" aria-labelledby="t d">
 <title id="t">informes-coyuntura-replicacion</title>
-<desc id="d">Código que reproduce los informes de coyuntura de Meta, Casanare y Arauca, desde las bases oficiales hasta el PDF.</desc>
+<desc id="d">Código que reproduce los informes de coyuntura departamentales y regionales, desde las bases oficiales hasta el PDF.</desc>
 <style>
 .f{fill:#00304a}
 .b{fill:none;stroke:#0086ad;stroke-opacity:.45}
@@ -18,9 +18,9 @@
 <rect class="a" x="24" y="22" width="32" height="2"/>
 <text x="24" y="46" class="c">INVESTIGACIÓN REPRODUCIBLE</text>
 <text x="24" y="76" class="n">informes-coyuntura-replicacion</text>
-<text x="24" y="104" class="d">Código que reproduce los informes de coyuntura de</text>
-<text x="24" y="124" class="d">Meta, Casanare y Arauca, desde las bases oficiales</text>
-<text x="24" y="144" class="d">hasta el PDF.</text>
-<text x="24" y="170" class="g">Python | Node.js | 3 DOI</text>
+<text x="24" y="104" class="d">Código que reproduce los informes de coyuntura</text>
+<text x="24" y="124" class="d">departamentales y regionales, desde las bases</text>
+<text x="24" y="144" class="d">oficiales hasta el PDF.</text>
+<text x="24" y="170" class="g">Python | Node.js | 11 DOI</text>
 <text x="416" y="170" class="v" text-anchor="end">VER REPOSITORIO</text>
 </svg>
